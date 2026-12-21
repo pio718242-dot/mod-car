@@ -1,0 +1,47 @@
+{
+  "engine_start": {
+    "category": "vehicles",
+    "subtitle": "subtitles.carmod.engine_start",
+    "sounds": [
+      "carmod:engine_start"
+    ]
+  },
+  "engine_idle": {
+    "category": "vehicles",
+    "subtitle": "subtitles.carmod.engine_idle",
+    "sounds": [
+      {
+        "name": "carmod:engine_idle",
+        "stream": true
+      }
+    ]
+  },
+  "engine_accelerate": {
+    "category": "vehicles",
+    "subtitle": "subtitles.carmod.engine_accelerate",
+    "sounds": [
+      "carmod:engine_accelerate"
+    ]
+  },
+  "horn": {
+    "category": "vehicles",
+    "subtitle": "subtitles.carmod.horn",
+    "sounds": [
+      "carmod:horn"
+    ]
+  },
+  "brake": {
+    "category": "vehicles",
+    "subtitle": "subtitles.carmod.brake",
+    "sounds": [
+      "carmod:brake"
+    ]
+  },
+  "crash": {
+    "category": "vehicles",
+    "subtitle": "subtitles.carmod.crash",
+    "sounds": [
+      "carmod:crash"
+    ]
+  }
+}

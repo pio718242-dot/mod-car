@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SS ",
+    "SRS",
+    "WWW"
+  ],
+  "key": {
+    "S": { "item": "carmod:steel_plate" },
+    "R": { "item": "carmod:engine_part" },
+    "W": { "item": "carmod:wheel" }
+  },
+  "result": {
+    "item": "carmod:truck_spawn_egg",
+    "count": 1
+  }
+}

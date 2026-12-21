@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+
+[[mods]]
+modId="carmod"
+version="1.0.0"
+displayName="Car Mod"
+authors="CarModDev"
+description='''
+Мод добавляет машины и транспорт в Minecraft!
+- Спорткар (быстрый)
+- Грузовик (вместительный)
+- Бензин и канистры
+'''
+
+[[dependencies.carmod]]
+modId="forge"
+mandatory=true
+versionRange="[49,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.carmod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.4]"
+ordering="NONE"
+side="BOTH"
