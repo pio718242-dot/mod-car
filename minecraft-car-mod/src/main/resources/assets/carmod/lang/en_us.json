@@ -1,0 +1,21 @@
+{
+  "item.car_spawn_egg": "Car Spawn Egg",
+  "item.truck_spawn_egg": "Truck Spawn Egg",
+  "item.fuel_canister": "Fuel Canister",
+  "item.engine_part": "Engine Part",
+  "item.wheel": "Wheel",
+  "item.steel_plate": "Steel Plate",
+  "item.car_spawn_egg.tooltip": "§aSpawns a sports car",
+  "item.car_spawn_egg.tooltip2": "Right-click a block to place",
+  "item.truck_spawn_egg.tooltip": "§6Spawns a truck",
+  "item.truck_spawn_egg.tooltip2": "Right-click a block to place",
+  "item.fuel_canister.tooltip": "§eFuel for vehicles",
+  "item.fuel_canister.tooltip2": "Right-click a vehicle to refuel",
+  "entity.carmod.car": "Sports Car",
+  "entity.carmod.truck": "Truck",
+  "itemGroup.carmod": "Car Mod",
+  "tooltip.carmod.fuel": "Fuel: %s/%s",
+  "tooltip.carmod.speed": "Speed: %s km/h",
+  "key.carmod.horn": "Horn",
+  "key.carmod.category": "Car Mod"
+}

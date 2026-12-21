@@ -1,0 +1,18 @@
+{
+  "entity_types": {
+    "carmod:car": {
+      "tracker_config": {
+        "range": 80,
+        "interval": 3,
+        "send_velocity": true
+      }
+    },
+    "carmod:truck": {
+      "tracker_config": {
+        "range": 80,
+        "interval": 3,
+        "send_velocity": true
+      }
+    }
+  }
+}

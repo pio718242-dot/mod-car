@@ -1,0 +1,7 @@
+{
+  "replace": false,
+  "values": [
+    "carmod:car",
+    "carmod:truck"
+  ]
+}

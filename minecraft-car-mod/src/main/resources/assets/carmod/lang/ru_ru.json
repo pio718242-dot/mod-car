@@ -1,0 +1,21 @@
+{
+  "item.car_spawn_egg": "Яйцо призыва спорткара",
+  "item.truck_spawn_egg": "Яйцо призыва грузовика",
+  "item.fuel_canister": "Канистра с топливом",
+  "item.engine_part": "Двигатель",
+  "item.wheel": "Колесо",
+  "item.steel_plate": "Стальная пластина",
+  "item.car_spawn_egg.tooltip": "§aПризывает спорткар",
+  "item.car_spawn_egg.tooltip2": "ПКМ по блоку для размещения",
+  "item.truck_spawn_egg.tooltip": "§6Призывает грузовик",
+  "item.truck_spawn_egg.tooltip2": "ПКМ по блоку для размещения",
+  "item.fuel_canister.tooltip": "§eТопливо для машин",
+  "item.fuel_canister.tooltip2": "ПКМ по машине для заправки",
+  "entity.carmod.car": "Спорткар",
+  "entity.carmod.truck": "Грузовик",
+  "itemGroup.carmod": "Car Mod",
+  "tooltip.carmod.fuel": "Топливо: %s/%s",
+  "tooltip.carmod.speed": "Скорость: %s км/ч",
+  "key.carmod.horn": "Сигнал",
+  "key.carmod.category": "Car Mod"
+}
